@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Clientes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Lista de Clientes</h1>
+
+  <input type="text" id="filtroModelo" placeholder="Filtrar por modelo">
+
+  <div id="listaClientes"></div>
+
+  <a href="cadastro.html">Cadastrar novo cliente</a>
+  <!-- MODAL DE EDIÇÃO -->
+<div id="modalEditar" class="modal">
+  <div class="modal-content">
+    <h2>Editar Cliente</h2>
+
+    <input type="text" id="editNome" placeholder="Nome">
+    <input type="text" id="editTelefone" placeholder="Telefone">
+    <input type="text" id="editModelo" placeholder="Modelo do carro">
+
+    <div class="modal-botoes">
+      <button id="salvarEdicao">Salvar</button>
+      <button class="cancelar" onclick="fecharModal()">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+<div id="listaClientes"></div>
+
+<div id="notificacao" class="notificacao"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
